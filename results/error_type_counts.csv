@@ -1,0 +1,7 @@
+error_type,count
+Extra tags,525
+Missing tags,1102
+Mixed missing and extra tags,128
+No tag predicted,2915
+Outside top-20 reference tags,839
+Wrong tag(s),306

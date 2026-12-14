@@ -1,0 +1,9 @@
+﻿.venv/
+.venv-d/
+__pycache__/
+*.py[cod]
+*.bak
+.ipynb_checkpoints/
+data/
+models/
+*.zip

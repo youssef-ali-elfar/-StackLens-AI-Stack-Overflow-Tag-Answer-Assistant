@@ -1,0 +1,2 @@
+StackLens AI | Idea 8
+Predict up to five of 20 frequent tags and retrieve related programming questions and highest-scored answers. Hypotheses: title+body improves macro-F1 over title alone; dense embeddings improve tag-overlap retrieval over TF-IDF. Compare BoW, TF-IDF and Word2Vec; LR/SVM; ablate bigrams and stopwords; evaluate precision@5, micro/macro-F1, retrieval proxy Hit@5 and human review; fixed train/validation/test split and three seeds. Cite StackSample and original posts. No Transformers. Team name pending.

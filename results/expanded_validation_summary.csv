@@ -1,0 +1,3 @@
+method,hit5,precision5,mrr,returned
+expanded_corpus,0.925,0.67,0.7933333333333333,4.925
+smart_reranking,0.915,0.669,0.815,4.925

@@ -1,0 +1,4 @@
+config,representation,classifier,field,ngram,stop,C,seed,micro_f1,macro_f1,precision5,converged
+6,tfidf,svm,text,"(1, 2)",english,1,42,0.6277855852238506,0.5760261030423727,0.1666412213740458,True
+6,tfidf,svm,text,"(1, 2)",english,1,123,0.6277855852238506,0.5760261030423727,0.1666412213740458,True
+6,tfidf,svm,text,"(1, 2)",english,1,2026,0.6277855852238506,0.5760261030423727,0.1666412213740458,True

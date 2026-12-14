@@ -1,0 +1,19 @@
+Id,title,tags,prediction,error_type,hypothesized_cause
+38616600,Shuffle divs with angularJS,[],"('javascript', 'html')",Outside top-20 reference tags,Reference tags fall outside the retained vocabulary; a proposed broad tag may still be reasonable.
+23887650,Remove a watcher from my bitbucket project.,[],"('java',)",Outside top-20 reference tags,Reference tags fall outside the retained vocabulary; a proposed broad tag may still be reasonable.
+26865560,Admob Mediation Questions,['android'],(),No tag predicted,All retained classifier margins were non-positive; title may be ambiguous or evidence sparse.
+16317910,Grouping using Regex in Java,['java'],(),No tag predicted,All retained classifier margins were non-positive; title may be ambiguous or evidence sparse.
+26631080,NSString and NSMutableString methods and casting via mutableCopy,['objective-c'],(),No tag predicted,All retained classifier margins were non-positive; title may be ambiguous or evidence sparse.
+29789410,using CodeDom create a generic method,"['asp.net', 'c#']","('c#',)",Missing tags,Classifier detected some reference labels but missed a related technical category.
+35244010,LIMIT in SQL query with left join,"['mysql', 'sql']","('mysql',)",Missing tags,Classifier detected some reference labels but missed a related technical category.
+3105250,PHP yes or no form,"['html', 'php']","('php',)",Missing tags,Classifier detected some reference labels but missed a related technical category.
+10794490,Multithreading in Python with the threading and queue modules,[],"('python',)",Outside top-20 reference tags,Reference tags fall outside the retained vocabulary; a proposed broad tag may still be reasonable.
+3258000,Why do inputs and selects use different box models?,['css'],"('html', 'css')",Extra tags,Related technical categories share vocabulary; possible plausible additional label.
+20489520,Capture Screen while animating,['ios'],"('ios', 'objective-c')",Extra tags,Related technical categories share vocabulary; possible plausible additional label.
+32198910,Does getting current class and method name reduce performance?,['c#'],"('java',)",Wrong tag(s),No intersection with retained reference tags; shared vocabulary across technologies may cause confusion.
+35687770,Perform Node.JS Query based on HTML select option,"['javascript', 'mysql']","('jquery',)",Wrong tag(s),No intersection with retained reference tags; shared vocabulary across technologies may cause confusion.
+12641190,ARC App Crashes when accessing @property form ARC static lib,['iphone'],"('ios',)",Wrong tag(s),No intersection with retained reference tags; shared vocabulary across technologies may cause confusion.
+8524300,Is :hover only limited to child elements?,['css'],"('html', 'css')",Extra tags,Related technical categories share vocabulary; possible plausible additional label.
+27838570,Deleting a record in a SQL database using PHP,"['html', 'php']","('php', 'mysql')",Mixed missing and extra tags,Overlapping technical concepts yield both a false positive and a false negative.
+7403440,iFrame Hide Scroll bars but still be able to scroll with mouse wheel,"['css', 'html']","('css', 'iphone')",Mixed missing and extra tags,Overlapping technical concepts yield both a false positive and a false negative.
+31987590,Delete row using datatable plugin then delete it from database,"['jquery', 'mysql']","('php', 'mysql')",Mixed missing and extra tags,Overlapping technical concepts yield both a false positive and a false negative.

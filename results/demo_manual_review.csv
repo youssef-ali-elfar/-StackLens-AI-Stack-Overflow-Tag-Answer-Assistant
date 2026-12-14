@@ -1,0 +1,6 @@
+query,top_question,ranking_score,manual_top1_assessment,reason
+How to sort a list in Python?,sorting a list in python,0.569,Relevant,"Demonstrates sorted(); examples include custom ordering, so adapt to simple ascending order."
+How to center a div horizontally and vertically using CSS?,Vertically center div when clicking on an anchor link,0.368,Not directly relevant,"Scroll positioning is not CSS layout centering; second answer uses legacy table-cell approach, not requested Flexbox."
+How to convert a String to an Integer in Java?,Java- Convert String Value to Integer,0.502,Partially relevant,Top answer handles K/M abbreviations; third returned answer uses Integer.parseInt on an array element.
+How to connect to a MySQL database using PHP?,Insert json data into mysql database using php,0.541,Not directly relevant,Top answer discusses query execution; lower results use legacy mysql_* APIs rather than requested mysqli.
+How to remove duplicate elements from a JavaScript array?,Get list of all elements in a JavaScript array,0.476,Not directly relevant,Top answer enumerates object keys; next concerns cookie entries rather than deduplicating the array.
