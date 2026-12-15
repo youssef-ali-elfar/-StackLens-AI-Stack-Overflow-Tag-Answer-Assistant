@@ -1,4 +1,6 @@
-StackLens AI - Idea 8, AI407
-Download https://www.kaggle.com/datasets/stackoverflow/stacksample
-Keep Questions.csv, Answers.csv, Tags.csv in the original ZIP. Run Run.cmd in VS Code, upload ZIP. Alternatively place it at data/stack.zip. Data is not bundled. Default CPU-friendly subset: first 30,000 questions, matched to tags and best scored available answer, deduplicated by normalized text; fixed 70/15/15 split; top 20 tags learned on training only. Confirm subset and duplicate groups before final evaluation.
-Run notebooks 01-05 in order with the installed kernel; run python experiments.py then python experiments.py --final after selection. Hit@5 uses shared tags as proxy relevance, not verified duplicate or answer correctness. Human review of retrieval is needed. Report 10 error cases, hypothesis verdicts and limitations after real runs. Colab: upload project and data, install requirements, set working directory to project. No transformers or AI APIs.
+StackLens AI — Stack Overflow Tag & Answer Assistant
+
+See README.md for the current installation guide, data layout, experiments and results.
+https://github.com/youssef-ali-elfar/-StackLens-AI-Stack-Overflow-Tag-Answer-Assistant#readme
+
+After installing requirements.txt and extracting StackSample into data/, run python web.py and open http://localhost:8000.
